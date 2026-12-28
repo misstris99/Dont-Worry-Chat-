@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://kw8lfboc52kd"]
+
+[ext_resource type="Script" uid="uid://jl48q2a2tf5j" path="res://scenes/main.gd" id="1_o5qli"]
+
+[node name="Main" type="Control" unique_id=466647544]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+accessibility_name = "Main"
+script = ExtResource("1_o5qli")
